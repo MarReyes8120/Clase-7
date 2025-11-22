@@ -1,0 +1,129 @@
+<!doctype html>
+<html>
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <h1>
+    Forms
+  </h1>
+
+  <!-- id es para qeu se lea con JavaScript -->
+  <form id="formulario">
+   <div>
+     <!-- Etiqueta -->
+    <Label for="nm">
+        Nombre:
+    </Label>
+    <!-- Cuadro donde ingresa algo el usuario -->
+     <!-- tipo texto -->
+    <input type="text" id="nombre"
+    name="nm" required
+    placeholder="Escribe tu nombre"> <!--campo requerido, no deja continuar si no se ha rellenado-->
+   </div>
+    
+   <div>
+    <label for="psw">Contraseña</label>
+    <input type="password" id="psw" name="psw"
+    placeholder="Escribe tu contraseña">
+
+   </div>
+
+   <div>
+    <label for="fecha">Contraseña</label>
+    <input type="date" id="fecha" name="fecha"
+    max="2025-12-12" min="2025-11-21">
+   </div>
+
+   <div>
+    <label for="opciones">Opciones:</label>
+    <div class="option">
+        <label for="opciones">Dollar</label>
+        <input type="radio" id="opcion1" name="opciones"
+        value="dollar">
+    </div>
+
+    <div class="option">
+        <label for="opciones">Colon</label>
+        <input type="radio" id="opcion2" name="opciones"
+        value="colon">
+    </div>
+   </div>
+
+   <div>
+    <label for="pais">Pais:</label>
+    <select name="pais" id="pais">
+        <option value="sv">El Salvador</option>
+        <option value="gt">Guatemala</option>
+        <option value="hn">Honduras</option>
+        <option value="ni">Nicaragua</option>
+        <option value="cr">Costa Rica</option>
+    </select>
+   </div>
+
+   <div>
+    <label for="archivo">Archivo</label>
+    <input type="file" id="archivo" name="archivo">
+   </div>
+
+   <div>
+    <label for="sabor">Opcion multiple</label>
+
+    <div class="option">
+        <label for="sabor">Fresa</label>
+       <input type="checkbox" name="sabor" id="fresa" value="fresa">
+   </div>
+
+   <div class="option">
+        <label for="sabor">Chocolate</label>
+       <input type="checkbox" name="sabor" id="chocolate" value="chocolate">
+   </div>
+
+   <div class="option">
+        <label for="sabor">Pistacho</label>
+       <input type="checkbox" name="sabor" id="pistacho" value="pistacho">
+   </div>
+
+   <div>
+    <label for="correo">Correo</label>
+    <input type="email" id="correo" name="correo"
+    placeholder="Escribe tu correo">
+   </div>
+
+   <div>
+    <Label for="telefono">
+        Telefono: 
+    </Label>
+     <!-- tipo numeros -->
+    <input type="number" id="telefono"
+    name="telefono" required
+    placeholder="8888-8888"> <!-- Label aparece dentro del cuadro del input-->
+   </div>
+
+   <div>
+    <label for="comentario">Comentario</label>
+    <textarea name="comentario" id="comentario" 
+    placeholder="Escribe tu comentario">
+    </textarea>
+   </div>
+
+   <div class="sendBtn">
+    <button class="btn" type="submit"> <!--submit automaticamente se entiende por enviar-->
+        Enviar
+    </button>
+     <button class="btn" type="submit" id="alerta">
+        Alerta
+    </button>
+   </div>
+  </div>
+  </form>
+
+  <script src="script.js"></script>
+
+</body>
+
+</html>

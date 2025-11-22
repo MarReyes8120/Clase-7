@@ -1,0 +1,36 @@
+body{
+    font-family: Arial, sans-serif;
+    margin: 20px;
+    background-color: rgb(34, 183, 233);
+}
+
+form{
+    background-color: aliceblue;
+    padding: 20px;
+    border-radius: 20px;
+}
+
+form div {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 15px; /*espacio entre los label y inputs*/
+}
+
+.sendBtn {
+    margin-bottom: 0;
+    gap: 10px;
+}
+
+.btn {
+    background-color: cadetblue;
+    border: none;
+    padding: 10px 0px;
+    border-radius: 20px;
+}
+
+.option{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    margin-top: 10px;
+}
